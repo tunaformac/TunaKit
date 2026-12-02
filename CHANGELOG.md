@@ -3,6 +3,16 @@
 TunaKit is in beta: breaking API changes can land in minor releases (1.x → 1.y)
 and are called out here. A stability commitment comes with 2.0.
 
+## 1.24.0
+
+- Added `CredentialedHTTPClient` for calling authenticated HTTP APIs. It is bound to one origin,
+  requires HTTPS except for literal loopback hosts, sends its bearer or header credential only to
+  that origin, refuses cross-origin and HTTPS→HTTP redirects before they are sent, applies a
+  30-second default timeout, and redacts the secret from its `CredentialedHTTPError` messages.
+  `init(connection:store:)` builds one from a saved connection.
+- Made `TypeRegistry.init()` public so hosts and tests can instantiate isolated registries without
+  mutating `TypeRegistry.shared`.
+
 ## 1.23.0
 
 - `.secret` connections can declare extra `fields` (`CatalogSettingDefinition` strings, option

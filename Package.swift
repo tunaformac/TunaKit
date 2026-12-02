@@ -10,8 +10,8 @@ let package = Package(
   targets: [
     .binaryTarget(
       name: "TunaKit",
-      url: "https://github.com/tunaformac/TunaKit/releases/download/v1.23.0/TunaKit-1.23.0.xcframework.zip",
-      checksum: "5eb96299a1c7238aa4f75d4332e7e11b3e374028c3272b74d60c2b047fcb8c53"
+      url: "https://github.com/tunaformac/TunaKit/releases/download/v1.24.0/TunaKit-1.24.0.xcframework.zip",
+      checksum: "f02d5076ca395c853fc3cd9ebb6e16a537223cb6ace59fb01dd01b8a8ea923f3"
     )
   ]
 )
