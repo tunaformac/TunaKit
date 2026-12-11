@@ -3,6 +3,13 @@
 TunaKit is in beta: breaking API changes can land in minor releases (1.x → 1.y)
 and are called out here. A stability commitment comes with 2.0.
 
+## 1.25.0
+
+- Added `CatalogTrailingAccessoryProviding` so an item can show a small image, such as a provider
+  logo required for attribution, at the trailing edge of its result row, apart from its main image.
+  It is an Objective-C protocol: extensions that adopt it still load in older Tuna, which shows no
+  accessory.
+
 ## 1.24.0
 
 - Added `CredentialedHTTPClient` for calling authenticated HTTP APIs. It is bound to one origin,
